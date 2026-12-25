@@ -1,0 +1,10 @@
+services:
+  analytics-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Optional: set RETAIL_API_TOKEN in your shell/.env to require a
+      # bearer token on /api routes. No default token is bundled.
+      RETAIL_API_TOKEN: "${RETAIL_API_TOKEN:-}"
+    restart: unless-stopped

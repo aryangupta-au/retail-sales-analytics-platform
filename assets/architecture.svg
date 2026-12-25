@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="System architecture diagram">
+  <rect width="1200" height="520" rx="20" fill="#f8fafc"/>
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <text x="48" y="58" font-size="28" font-weight="700" fill="#0f172a">Architecture</text>
+    <text x="48" y="86" font-size="15" fill="#64748b">Dependency-free Python core, SQL warehouse, TypeScript dashboard</text>
+
+    <g font-size="16" font-weight="700" fill="#0f172a">
+      <rect x="48" y="150" width="220" height="120" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="72" y="192">CSV sources</text>
+      <g font-size="13" font-weight="400" fill="#64748b">
+        <text x="72" y="218">sales · traffic · inventory</text>
+        <text x="72" y="240">labelled synthetic sample</text>
+      </g>
+
+      <rect x="348" y="150" width="240" height="120" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+      <text x="372" y="192">Ingestion pipeline</text>
+      <g font-size="13" font-weight="400" fill="#64748b">
+        <text x="372" y="218">clean · validate · quarantine</text>
+        <text x="372" y="240">Decimal money · AUD / GST rules</text>
+      </g>
+
+      <rect x="668" y="150" width="220" height="120" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="692" y="192">SQLite warehouse</text>
+      <g font-size="13" font-weight="400" fill="#64748b">
+        <text x="692" y="218">schema.sql · indexes</text>
+        <text x="692" y="240">ingestion audit + quarantine</text>
+      </g>
+
+      <rect x="668" y="340" width="220" height="120" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+      <text x="692" y="382">KPI engine</text>
+      <g font-size="13" font-weight="400" fill="#64748b">
+        <text x="692" y="408">AOV · conversion · margin</text>
+        <text x="692" y="430">cohorts · RFM · forecast</text>
+      </g>
+
+      <rect x="348" y="340" width="240" height="120" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="372" y="382">REST API + CLI</text>
+      <g font-size="13" font-weight="400" fill="#64748b">
+        <text x="372" y="408">/api/analysis · /api/report</text>
+        <text x="372" y="430">optional bearer token</text>
+      </g>
+
+      <rect x="48" y="340" width="220" height="120" rx="14" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+      <text x="72" y="382">Consumers</text>
+      <g font-size="13" font-weight="400" fill="#64748b">
+        <text x="72" y="408">React dashboard (TS)</text>
+        <text x="72" y="430">HTML report · SQL queries</text>
+      </g>
+    </g>
+
+    <g stroke="#0f766e" stroke-width="3" fill="none" marker-end="url(#arrow)">
+      <line x1="272" y1="210" x2="342" y2="210"/>
+      <line x1="592" y1="210" x2="662" y2="210"/>
+      <line x1="778" y1="274" x2="778" y2="334"/>
+      <line x1="662" y1="400" x2="594" y2="400"/>
+      <line x1="342" y1="400" x2="274" y2="400"/>
+    </g>
+    <defs>
+      <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+        <path d="M0 0 L7 3 L0 6 Z" fill="#0f766e"/>
+      </marker>
+    </defs>
+    <text x="968" y="200" font-size="14" fill="#64748b">Docker / Compose</text>
+    <text x="968" y="224" font-size="14" fill="#64748b">GitHub Actions CI</text>
+    <text x="968" y="248" font-size="14" fill="#64748b">unittest suite</text>
+  </g>
+</svg>

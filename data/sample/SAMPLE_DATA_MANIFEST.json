@@ -1,0 +1,10 @@
+{
+  "data_classification": "SYNTHETIC SAMPLE DATA \u2014 invented customers, stores and orders for demonstration only; not real trading data.",
+  "currency": "AUD (GST-inclusive prices)",
+  "seed": 42,
+  "files": [
+    "sample_inventory.csv",
+    "sample_sales.csv",
+    "sample_traffic.csv"
+  ]
+}

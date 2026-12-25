@@ -1,0 +1,97 @@
+snapshot_date,store_id,product_sku,product_name,category,units_on_hand,unit_cost_aud,reorder_point
+2026-06-30,SYD01,APP-001,Merino Crew Jumper,Apparel,13,52.00,8
+2026-06-30,SYD01,APP-002,Organic Cotton Tee,Apparel,17,16.50,8
+2026-06-30,SYD01,APP-003,Waterproof Rain Jacket,Apparel,3,84.00,4
+2026-06-30,SYD01,HOM-001,Stoneware Dinner Set,Homewares,12,47.00,4
+2026-06-30,SYD01,HOM-002,Linen Quilt Cover Set,Homewares,9,61.00,4
+2026-06-30,SYD01,HOM-003,Scented Soy Candle,Homewares,7,12.00,4
+2026-06-30,SYD01,ELE-001,Noise-Cancelling Headphones,Electronics,18,158.00,4
+2026-06-30,SYD01,ELE-002,Smart Speaker Mini,Electronics,3,48.00,4
+2026-06-30,SYD01,ELE-003,USB-C Charging Hub,Electronics,16,31.00,8
+2026-06-30,SYD01,BEA-001,Vitamin C Serum,Beauty,9,19.00,8
+2026-06-30,SYD01,BEA-002,Mineral Sunscreen SPF50,Beauty,20,11.50,6
+2026-06-30,SYD01,SPO-001,Trail Running Shoes,Sport,18,96.00,6
+2026-06-30,SYD01,SPO-002,Insulated Drink Bottle 1L,Sport,10,15.00,6
+2026-06-30,SYD01,SPO-003,Yoga Mat Pro,Sport,2,33.00,6
+2026-06-30,SYD01,TOY-001,Wooden Train Set,Toys,9,29.00,8
+2026-06-30,SYD01,TOY-002,1000-Piece Jigsaw Puzzle,Toys,5,9.50,4
+2026-06-30,MEL01,APP-001,Merino Crew Jumper,Apparel,16,52.00,4
+2026-06-30,MEL01,APP-002,Organic Cotton Tee,Apparel,18,16.50,4
+2026-06-30,MEL01,APP-003,Waterproof Rain Jacket,Apparel,8,84.00,6
+2026-06-30,MEL01,HOM-001,Stoneware Dinner Set,Homewares,3,47.00,8
+2026-06-30,MEL01,HOM-002,Linen Quilt Cover Set,Homewares,9,61.00,4
+2026-06-30,MEL01,HOM-003,Scented Soy Candle,Homewares,11,12.00,6
+2026-06-30,MEL01,ELE-001,Noise-Cancelling Headphones,Electronics,3,158.00,6
+2026-06-30,MEL01,ELE-002,Smart Speaker Mini,Electronics,15,48.00,4
+2026-06-30,MEL01,ELE-003,USB-C Charging Hub,Electronics,6,31.00,4
+2026-06-30,MEL01,BEA-001,Vitamin C Serum,Beauty,8,19.00,8
+2026-06-30,MEL01,BEA-002,Mineral Sunscreen SPF50,Beauty,7,11.50,4
+2026-06-30,MEL01,SPO-001,Trail Running Shoes,Sport,1,96.00,8
+2026-06-30,MEL01,SPO-002,Insulated Drink Bottle 1L,Sport,13,15.00,8
+2026-06-30,MEL01,SPO-003,Yoga Mat Pro,Sport,1,33.00,8
+2026-06-30,MEL01,TOY-001,Wooden Train Set,Toys,20,29.00,6
+2026-06-30,MEL01,TOY-002,1000-Piece Jigsaw Puzzle,Toys,11,9.50,6
+2026-06-30,BNE01,APP-001,Merino Crew Jumper,Apparel,20,52.00,6
+2026-06-30,BNE01,APP-002,Organic Cotton Tee,Apparel,18,16.50,8
+2026-06-30,BNE01,APP-003,Waterproof Rain Jacket,Apparel,4,84.00,4
+2026-06-30,BNE01,HOM-001,Stoneware Dinner Set,Homewares,15,47.00,6
+2026-06-30,BNE01,HOM-002,Linen Quilt Cover Set,Homewares,11,61.00,8
+2026-06-30,BNE01,HOM-003,Scented Soy Candle,Homewares,1,12.00,6
+2026-06-30,BNE01,ELE-001,Noise-Cancelling Headphones,Electronics,5,158.00,4
+2026-06-30,BNE01,ELE-002,Smart Speaker Mini,Electronics,7,48.00,4
+2026-06-30,BNE01,ELE-003,USB-C Charging Hub,Electronics,18,31.00,8
+2026-06-30,BNE01,BEA-001,Vitamin C Serum,Beauty,20,19.00,8
+2026-06-30,BNE01,BEA-002,Mineral Sunscreen SPF50,Beauty,17,11.50,6
+2026-06-30,BNE01,SPO-001,Trail Running Shoes,Sport,11,96.00,8
+2026-06-30,BNE01,SPO-002,Insulated Drink Bottle 1L,Sport,6,15.00,6
+2026-06-30,BNE01,SPO-003,Yoga Mat Pro,Sport,3,33.00,6
+2026-06-30,BNE01,TOY-001,Wooden Train Set,Toys,10,29.00,4
+2026-06-30,BNE01,TOY-002,1000-Piece Jigsaw Puzzle,Toys,7,9.50,8
+2026-06-30,PER01,APP-001,Merino Crew Jumper,Apparel,1,52.00,6
+2026-06-30,PER01,APP-002,Organic Cotton Tee,Apparel,1,16.50,8
+2026-06-30,PER01,APP-003,Waterproof Rain Jacket,Apparel,19,84.00,6
+2026-06-30,PER01,HOM-001,Stoneware Dinner Set,Homewares,3,47.00,4
+2026-06-30,PER01,HOM-002,Linen Quilt Cover Set,Homewares,5,61.00,8
+2026-06-30,PER01,HOM-003,Scented Soy Candle,Homewares,0,12.00,8
+2026-06-30,PER01,ELE-001,Noise-Cancelling Headphones,Electronics,20,158.00,6
+2026-06-30,PER01,ELE-002,Smart Speaker Mini,Electronics,20,48.00,4
+2026-06-30,PER01,ELE-003,USB-C Charging Hub,Electronics,8,31.00,4
+2026-06-30,PER01,BEA-001,Vitamin C Serum,Beauty,0,19.00,6
+2026-06-30,PER01,BEA-002,Mineral Sunscreen SPF50,Beauty,8,11.50,4
+2026-06-30,PER01,SPO-001,Trail Running Shoes,Sport,16,96.00,8
+2026-06-30,PER01,SPO-002,Insulated Drink Bottle 1L,Sport,6,15.00,4
+2026-06-30,PER01,SPO-003,Yoga Mat Pro,Sport,8,33.00,6
+2026-06-30,PER01,TOY-001,Wooden Train Set,Toys,8,29.00,4
+2026-06-30,PER01,TOY-002,1000-Piece Jigsaw Puzzle,Toys,16,9.50,8
+2026-06-30,ADL01,APP-001,Merino Crew Jumper,Apparel,10,52.00,8
+2026-06-30,ADL01,APP-002,Organic Cotton Tee,Apparel,15,16.50,4
+2026-06-30,ADL01,APP-003,Waterproof Rain Jacket,Apparel,9,84.00,6
+2026-06-30,ADL01,HOM-001,Stoneware Dinner Set,Homewares,9,47.00,6
+2026-06-30,ADL01,HOM-002,Linen Quilt Cover Set,Homewares,12,61.00,6
+2026-06-30,ADL01,HOM-003,Scented Soy Candle,Homewares,17,12.00,6
+2026-06-30,ADL01,ELE-001,Noise-Cancelling Headphones,Electronics,2,158.00,6
+2026-06-30,ADL01,ELE-002,Smart Speaker Mini,Electronics,8,48.00,4
+2026-06-30,ADL01,ELE-003,USB-C Charging Hub,Electronics,4,31.00,8
+2026-06-30,ADL01,BEA-001,Vitamin C Serum,Beauty,4,19.00,4
+2026-06-30,ADL01,BEA-002,Mineral Sunscreen SPF50,Beauty,14,11.50,6
+2026-06-30,ADL01,SPO-001,Trail Running Shoes,Sport,20,96.00,6
+2026-06-30,ADL01,SPO-002,Insulated Drink Bottle 1L,Sport,14,15.00,4
+2026-06-30,ADL01,SPO-003,Yoga Mat Pro,Sport,8,33.00,8
+2026-06-30,ADL01,TOY-001,Wooden Train Set,Toys,4,29.00,6
+2026-06-30,ADL01,TOY-002,1000-Piece Jigsaw Puzzle,Toys,17,9.50,8
+2026-06-30,HBA01,APP-001,Merino Crew Jumper,Apparel,11,52.00,4
+2026-06-30,HBA01,APP-002,Organic Cotton Tee,Apparel,1,16.50,8
+2026-06-30,HBA01,APP-003,Waterproof Rain Jacket,Apparel,7,84.00,8
+2026-06-30,HBA01,HOM-001,Stoneware Dinner Set,Homewares,15,47.00,4
+2026-06-30,HBA01,HOM-002,Linen Quilt Cover Set,Homewares,16,61.00,6
+2026-06-30,HBA01,HOM-003,Scented Soy Candle,Homewares,13,12.00,8
+2026-06-30,HBA01,ELE-001,Noise-Cancelling Headphones,Electronics,4,158.00,6
+2026-06-30,HBA01,ELE-002,Smart Speaker Mini,Electronics,8,48.00,4
+2026-06-30,HBA01,ELE-003,USB-C Charging Hub,Electronics,7,31.00,8
+2026-06-30,HBA01,BEA-001,Vitamin C Serum,Beauty,11,19.00,8
+2026-06-30,HBA01,BEA-002,Mineral Sunscreen SPF50,Beauty,3,11.50,6
+2026-06-30,HBA01,SPO-001,Trail Running Shoes,Sport,10,96.00,6
+2026-06-30,HBA01,SPO-002,Insulated Drink Bottle 1L,Sport,4,15.00,4
+2026-06-30,HBA01,SPO-003,Yoga Mat Pro,Sport,2,33.00,6
+2026-06-30,HBA01,TOY-001,Wooden Train Set,Toys,20,29.00,8
+2026-06-30,HBA01,TOY-002,1000-Piece Jigsaw Puzzle,Toys,12,9.50,6

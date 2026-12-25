@@ -1,0 +1,84 @@
+:root {
+  --ink: #0f172a;
+  --muted: #64748b;
+  --teal: #0f766e;
+  --line: #e2e8f0;
+  --bg: #f8fafc;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.dashboard { max-width: 1080px; margin: 0 auto; padding: 32px 20px 56px; }
+
+.dashboard header {
+  background: linear-gradient(120deg, #0f766e, #155e75);
+  color: #fff;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.dashboard header h1 { margin: 0 0 6px; font-size: 28px; }
+.dashboard header p { margin: 0 0 14px; opacity: 0.88; }
+.dashboard select { padding: 6px 10px; border-radius: 8px; border: none; }
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.kpi-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.kpi-label {
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+.kpi-value { font-size: 24px; font-weight: 700; margin: 6px 0 0; }
+.kpi-hint { color: var(--muted); font-size: 12px; margin: 6px 0 0; }
+
+section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+  margin: 16px 0;
+}
+
+section.kpi-grid { background: none; border: none; padding: 0; }
+
+h2 { margin: 0 0 14px; font-size: 18px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; }
+td.num, th.num { text-align: right; }
+
+.chart { width: 100%; height: auto; }
+.chart-label { font-size: 12px; fill: #64748b; }
+.chart-value { font-size: 12px; fill: #0f172a; font-weight: 600; }
+
+figure { margin: 0; }
+figcaption { color: var(--muted); font-size: 13px; margin-top: 8px; }
+
+@media (max-width: 640px) {
+  .dashboard { padding: 16px 12px 40px; }
+  .kpi-value { font-size: 20px; }
+  table { font-size: 13px; }
+}

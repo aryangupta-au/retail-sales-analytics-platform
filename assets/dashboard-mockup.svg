@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Dashboard mockup with synthetic sample figures">
+  <rect width="1200" height="760" fill="#f1f5f9"/>
+  <rect x="40" y="36" width="1120" height="688" rx="20" fill="#ffffff" stroke="#e2e8f0"/>
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <rect x="40" y="36" width="1120" height="104" rx="20" fill="#0f766e"/>
+    <rect x="40" y="110" width="1120" height="30" fill="#0f766e"/>
+    <text x="76" y="86" font-size="30" font-weight="700" fill="#ffffff">Retail Sales Analytics</text>
+    <text x="76" y="116" font-size="15" fill="#ccfbf1">Synthetic sample data · AUD, GST-inclusive unless stated</text>
+    <rect x="920" y="66" width="200" height="40" rx="10" fill="#ffffff"/>
+    <text x="942" y="92" font-size="15" fill="#0f172a">All channels ▾</text>
+
+    <g>
+      <rect x="76" y="168" width="240" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+      <rect x="336" y="168" width="240" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+      <rect x="596" y="168" width="240" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+      <rect x="856" y="168" width="268" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+      <g font-size="13" fill="#64748b">
+        <text x="96" y="198">REVENUE (INC. GST)</text>
+        <text x="356" y="198">ORDERS</text>
+        <text x="616" y="198">AVERAGE ORDER VALUE</text>
+        <text x="876" y="198">CONVERSION RATE</text>
+      </g>
+      <g font-size="30" font-weight="700" fill="#0f172a">
+        <text x="96" y="240">$—</text>
+        <text x="356" y="240">—</text>
+        <text x="616" y="240">$—</text>
+        <text x="876" y="240">—%</text>
+      </g>
+      <text x="96" y="262" font-size="12" fill="#94a3b8">live values come from /api/analysis</text>
+    </g>
+
+    <text x="76" y="322" font-size="19" font-weight="700" fill="#0f172a">Monthly revenue &amp; forecast</text>
+    <g stroke="#e2e8f0"><line x1="76" y1="360" x2="1124" y2="360"/><line x1="76" y1="420" x2="1124" y2="420"/><line x1="76" y1="480" x2="1124" y2="480"/></g>
+    <polyline points="76,470 190,445 304,455 418,420 532,432 646,392 760,405 874,358" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round"/>
+    <polyline points="874,358 988,340 1124,322" fill="none" stroke="#f59e0b" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>
+    <g font-size="13" fill="#64748b">
+      <text x="76" y="512">Jul</text><text x="418" y="512">Dec</text><text x="760" y="512">Apr</text><text x="1050" y="512">forecast</text>
+    </g>
+
+    <text x="76" y="566" font-size="19" font-weight="700" fill="#0f172a">Category performance</text>
+    <g font-size="14" fill="#334155">
+      <text x="76" y="602">Apparel</text><text x="76" y="638">Electronics</text><text x="76" y="674">Homewares</text>
+    </g>
+    <rect x="220" y="586" width="520" height="20" rx="6" fill="#0f766e"/>
+    <rect x="220" y="622" width="430" height="20" rx="6" fill="#2563eb"/>
+    <rect x="220" y="658" width="340" height="20" rx="6" fill="#f59e0b"/>
+    <text x="800" y="602" font-size="13" fill="#64748b">RFM segments · cohorts · store table below</text>
+  </g>
+</svg>
